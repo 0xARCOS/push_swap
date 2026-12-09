@@ -1,0 +1,9 @@
+# Objetos y ejecutable
+*.o
+push_swap
+
+# Checker de 42
+checker_linux
+checker_Mac
+
+.DS_Store
